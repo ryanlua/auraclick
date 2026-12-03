@@ -6,14 +6,14 @@
 
 <div align="center">
 
-  [![CI](https://github.com/ryanlua/auraclick/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanlua/auraclick/actions/workflows/ci.yml)
+  [![CI](https://github.com/ryanlua/aura-click/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanlua/aura-click/actions/workflows/ci.yml)
   [![Crowdin](https://badges.crowdin.net/auraclick/localized.svg)](https://crowdin.com/project/auraclick)
   [![Discord](https://discord.com/api/guilds/1439913117067907094/widget.png)](https://discord.gg/VVSxKCCQ5D)
 
 </div>
 
 > [!IMPORTANT]
-> This app is currently in public preview. Share your feedback by creating a new [issue](https://github.com/ryanlua/auraclick/issues).
+> This app is currently in public preview. Share your feedback by creating a new [issue](https://github.com/ryanlua/aura-click/issues).
 
 A modern, high-performance auto clicker for Windows. Automate mouse clicks with a hotkey and customize click intervals, click types, and more.
 
@@ -48,7 +48,7 @@ winget install 9NTVRZD0MF7F -s msstore
 
 ### GitHub Releases
 
-To install Aura Click from [GitHub Releases](https://github.com/ryanlua/auraclick/releases), download and open the latest `AuraClick.appinstaller` file and follow the installation prompts.
+To install Aura Click from [GitHub Releases](https://github.com/ryanlua/aura-click/releases), download and open the latest `AuraClick.appinstaller` file and follow the installation prompts.
 
 ### SourceForge
 
@@ -66,7 +66,7 @@ Help us translate into more languages! Join our [Crowdin project](https://crowdi
 
 We welcome contributions from everyone. Before contributing, read the [contribution guidelines](.github/CONTRIBUTING.md).
 
-When you're ready, [make your first contribution](https://github.com/ryanlua/auraclick/contribute) to this repository by tackling an issue.
+When you're ready, [make your first contribution](https://github.com/ryanlua/aura-click/contribute) to this repository by tackling an issue.
 
 ## 💖 Sponsors
 
