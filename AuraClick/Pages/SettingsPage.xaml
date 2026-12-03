@@ -179,12 +179,12 @@
                                     x:Name="PrivacyPolicyHyperlinkButton"
                                     x:Uid="HyperlinkButtonPrivacyPolicy"
                                     Margin="{StaticResource HyperlinkButtonNegativeMargin}"
-                                    NavigateUri="https://github.com/ryanlua/auraclick/blob/HEAD/PRIVACY_POLICY.md" />
+                                    NavigateUri="https://github.com/ryanlua/aura-click/blob/HEAD/PRIVACY_POLICY.md" />
                                 <HyperlinkButton
                                     x:Name="LicenseHyperlinkButton"
                                     x:Uid="HyperlinkButtonLicense"
                                     Margin="{StaticResource HyperlinkButtonNegativeMargin}"
-                                    NavigateUri="https://github.com/ryanlua/auraclick/blob/HEAD/COPYING.md" />
+                                    NavigateUri="https://github.com/ryanlua/aura-click/blob/HEAD/COPYING.md" />
                             </StackPanel>
                         </controls:SettingsCard>
 
@@ -204,7 +204,7 @@
                                     x:Name="GitHubHyperlinkButton"
                                     Margin="{StaticResource HyperlinkButtonNegativeMargin}"
                                     Content="GitHub"
-                                    NavigateUri="https://github.com/ryanlua/auraclick" />
+                                    NavigateUri="https://github.com/ryanlua/aura-click" />
                                 <HyperlinkButton
                                     x:Name="CrowdinHyperlinkButton"
                                     Margin="{StaticResource HyperlinkButtonNegativeMargin}"
