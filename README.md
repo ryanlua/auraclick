@@ -42,7 +42,7 @@ You can install Aura Click from the [Microsoft Store's Aura Click page](https://
 
 To install Aura Click using the [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/), it's as simple as running the following command from the command line / PowerShell:
 
-```
+```powershell
 winget install 9NTVRZD0MF7F -s msstore
 ```
 
