@@ -74,7 +74,7 @@ Help support this app by [sponsoring us](https://github.com/sponsors/ryanlua) to
 
 ## 🪪 License
 
-Aura Click is released under the [GNU General Public License v3.0](COPYING.md).
+Aura Click is released under the [GNU General Public License v3.0](LICENSE).
 
 > Copyright © 2026 Ryan Luu
 >

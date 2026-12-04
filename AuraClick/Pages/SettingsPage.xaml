@@ -184,7 +184,7 @@
                                     x:Name="LicenseHyperlinkButton"
                                     x:Uid="HyperlinkButtonLicense"
                                     Margin="{StaticResource HyperlinkButtonNegativeMargin}"
-                                    NavigateUri="https://github.com/ryanlua/aura-click/blob/HEAD/COPYING.md" />
+                                    NavigateUri="https://github.com/ryanlua/aura-click/blob/HEAD/LICENSE" />
                             </StackPanel>
                         </controls:SettingsCard>
 
